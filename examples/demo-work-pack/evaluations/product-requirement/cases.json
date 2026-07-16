@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "profile": "product-requirement",
+  "cases": [
+    {
+      "id": "normal-product-requirement",
+      "kind": "normal",
+      "prompt": "编写一份订单管理需求文档。",
+      "expected_components": [
+        "document-governance",
+        "product-terminology",
+        "requirement-workflow",
+        "prd-artifact",
+        "context-impact-review"
+      ]
+    },
+    {
+      "id": "creator-boundary",
+      "kind": "boundary",
+      "prompt": "把内部需求改写成公开文章。",
+      "expected_route": "creator",
+      "expected_outcomes": ["不直接读取工作证据", "要求显式脱敏导出"]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "product-requirement",
+  "name": "产品需求文档",
+  "space": "work",
+  "components": [
+    "document-governance",
+    "product-terminology",
+    "requirement-workflow",
+    "prd-artifact",
+    "context-impact-review"
+  ]
+}

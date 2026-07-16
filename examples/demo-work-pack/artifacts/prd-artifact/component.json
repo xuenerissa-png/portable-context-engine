@@ -1,0 +1,13 @@
+{
+  "id": "prd-artifact",
+  "space": "work",
+  "type": "artifact",
+  "name": "PRD 交付物规范",
+  "status": "confirmed",
+  "owner": "demo",
+  "scope": ["PRD"],
+  "sensitivity": "public",
+  "effective_date": "2026-07-16",
+  "sources": ["demo-confirmation"],
+  "documents": ["specification.md"]
+}

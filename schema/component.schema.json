@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Portable Context Component",
+  "type": "object",
+  "required": ["id", "space", "type", "name", "status", "sensitivity", "documents"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "space": {"enum": ["work", "creator", "exploration"]},
+    "type": {"enum": ["policy", "domain", "workflow", "artifact"]},
+    "subtype": {"type": "string"},
+    "name": {"type": "string"},
+    "status": {"enum": ["draft", "candidate", "confirmed", "deprecated", "archived"]},
+    "owner": {"type": "string"},
+    "scope": {"type": "array", "items": {"type": "string"}},
+    "sensitivity": {"enum": ["public", "personal-private", "internal", "confidential"]},
+    "effective_date": {"type": ["string", "null"]},
+    "sources": {"type": "array", "items": {"type": "string"}},
+    "documents": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

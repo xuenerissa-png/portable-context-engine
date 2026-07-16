@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "demo-work-context",
+  "space": "work",
+  "classification": "example",
+  "owner": "demo",
+  "cross_space_export": "deny_by_default",
+  "allowed_targets": ["local"],
+  "component_roots": ["policies", "domains", "workflows", "artifacts", "quality-gates"],
+  "evidence_registry": "evidence/registry.json",
+  "change_candidates": "change-candidates"
+}

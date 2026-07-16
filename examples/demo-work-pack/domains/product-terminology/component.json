@@ -1,0 +1,13 @@
+{
+  "id": "product-terminology",
+  "space": "work",
+  "type": "domain",
+  "name": "示例产品术语",
+  "status": "confirmed",
+  "owner": "demo",
+  "scope": ["订单管理"],
+  "sensitivity": "public",
+  "effective_date": "2026-07-16",
+  "sources": ["demo-confirmation"],
+  "documents": ["terminology.md"]
+}

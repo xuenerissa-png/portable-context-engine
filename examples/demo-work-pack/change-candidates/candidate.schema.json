@@ -1,0 +1,4 @@
+{
+  "type": "object",
+  "required": ["id", "space", "summary", "source", "proposed_layer", "rationale", "authority", "status", "decision", "created_at"]
+}

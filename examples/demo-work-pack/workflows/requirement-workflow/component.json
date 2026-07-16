@@ -1,0 +1,13 @@
+{
+  "id": "requirement-workflow",
+  "space": "work",
+  "type": "workflow",
+  "name": "需求分析流程",
+  "status": "confirmed",
+  "owner": "demo",
+  "scope": ["需求分析", "PRD 编制"],
+  "sensitivity": "public",
+  "effective_date": "2026-07-16",
+  "sources": ["demo-confirmation"],
+  "documents": ["workflow.md"]
+}

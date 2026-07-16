@@ -1,0 +1,13 @@
+{
+  "id": "document-governance",
+  "space": "work",
+  "type": "policy",
+  "name": "示例文档治理规则",
+  "status": "confirmed",
+  "owner": "demo",
+  "scope": ["产品需求文档"],
+  "sensitivity": "public",
+  "effective_date": "2026-07-16",
+  "sources": ["demo-confirmation"],
+  "documents": ["rules.md"]
+}

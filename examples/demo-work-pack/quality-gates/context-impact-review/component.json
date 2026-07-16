@@ -1,0 +1,14 @@
+{
+  "id": "context-impact-review",
+  "space": "work",
+  "type": "workflow",
+  "subtype": "context-governance",
+  "name": "Context 影响判断门",
+  "status": "confirmed",
+  "owner": "demo",
+  "scope": ["文档修改", "规则维护"],
+  "sensitivity": "public",
+  "effective_date": "2026-07-16",
+  "sources": ["demo-confirmation"],
+  "documents": ["decision-rules.md"]
+}
